@@ -1,0 +1,18 @@
+plugins {
+    id 'java'
+}
+
+group 'snake'
+version '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Add any dependencies here if needed
+}
+
+test {
+    useJUnitPlatform()
+}
